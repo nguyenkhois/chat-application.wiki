@@ -1,3 +1,6 @@
+## Documents
+* [Firebase for web platform (for Firebase version 2.4.2)](https://www.firebase.com/docs/web/)
+
 ## Tips
 * [Firebase web codelab - Friendly chat (a real-time chat application)](https://codelabs.developers.google.com/codelabs/firebase-web/)
 
