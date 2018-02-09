@@ -1,5 +1,5 @@
 ## Tips
-* [Firebase web codelab - Friendly chat](https://codelabs.developers.google.com/codelabs/firebase-web/)
+* [Firebase web codelab - Friendly chat (a real-time chat application)](https://codelabs.developers.google.com/codelabs/firebase-web/)
 
 ## Guides
 * [Getting started with Firebase real-time database for the web](https://medium.com/evenbit/getting-started-with-firebase-real-time-database-for-the-web-f53b527aae27)
