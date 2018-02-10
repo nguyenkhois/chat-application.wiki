@@ -1,8 +1,9 @@
 ## Documents
+* [Google - Firebase Guides](https://firebase.google.com/docs/guides/?authuser=0)
 * [Firebase for web platform (for Firebase version 2.4.2)](https://www.firebase.com/docs/web/)
 
 ## Tips
-* [Firebase web codelab - Friendly chat (a real-time chat application)](https://codelabs.developers.google.com/codelabs/firebase-web/)
+* [Google - Firebase web codelab - Friendly chat (a real-time chat application)](https://codelabs.developers.google.com/codelabs/firebase-web/)
 
 ## Guides
 * [Getting started with Firebase real-time database for the web](https://medium.com/evenbit/getting-started-with-firebase-real-time-database-for-the-web-f53b527aae27)
