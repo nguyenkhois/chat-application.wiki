@@ -1,5 +1,6 @@
 ## Documents
 * [Google - Firebase Guides](https://firebase.google.com/docs/guides/?authuser=0)
+* [Google - Firebase Realtime database for Web Apps](https://firebase.google.com/docs/database/web/start)
 * [Firebase for web platform (for Firebase version 2.4.2)](https://www.firebase.com/docs/web/)
 
 ## Tips
