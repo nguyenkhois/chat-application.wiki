@@ -3,6 +3,12 @@
 * [Google - Firebase Realtime database for Web Apps](https://firebase.google.com/docs/database/web/start)
 * [Firebase for web platform (for Firebase version 2.4.2)](https://www.firebase.com/docs/web/)
 
+## Video
+* [Getting Started with Firebase on the Web - Firecasts](https://www.youtube.com/watch?v=k1D0_wFlXgo)
+* [Getting started with Firebase Auth on the Web - Firecasts](https://www.youtube.com/watch?v=-OKrloDzGpU)
+* [Getting Started with the Firebase Realtime Database on the Web, Part 1 - Firecasts](https://www.youtube.com/watch?v=noB98K6A0TY)
+* [Getting Started with the Firebase Realtime Database on the Web, Part 2 - Firecasts](https://www.youtube.com/watch?v=dBscwaqNPuk)
+
 ## Tips
 * [Google - Firebase web codelab - Friendly chat (a real-time chat application)](https://codelabs.developers.google.com/codelabs/firebase-web/)
 
