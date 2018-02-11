@@ -4,8 +4,10 @@
 * [Firebase for web platform (for Firebase version 2.4.2)](https://www.firebase.com/docs/web/)
 
 ## Video
+* [The Firebase YouTube Channel](https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg)
 * [Getting Started with Firebase on the Web - Firecasts](https://www.youtube.com/watch?v=k1D0_wFlXgo)
 * [Getting started with Firebase Auth on the Web - Firecasts](https://www.youtube.com/watch?v=-OKrloDzGpU)
+* [Getting Started with Firebase Anonymous Authentication on the Web - Firecasts](https://www.youtube.com/watch?v=ApG8L2RKrSI)
 * [Getting Started with the Firebase Realtime Database on the Web, Part 1 - Firecasts](https://www.youtube.com/watch?v=noB98K6A0TY)
 * [Getting Started with the Firebase Realtime Database on the Web, Part 2 - Firecasts](https://www.youtube.com/watch?v=dBscwaqNPuk)
 
