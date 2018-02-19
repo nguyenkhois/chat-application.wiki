@@ -15,6 +15,8 @@
 
 ## Tips
 * [Google - Firebase web codelab - Friendly chat (a real-time chat application)](https://codelabs.developers.google.com/codelabs/firebase-web/)
+* [Google - Firechat on GitHub](https://github.com/firebase/firechat)
+* [Google - Firechat on internet](https://firechat.firebaseapp.com/)
 
 ## Guides
 * [Getting started with Firebase real-time database for the web](https://medium.com/evenbit/getting-started-with-firebase-real-time-database-for-the-web-f53b527aae27)
