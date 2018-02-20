@@ -1,4 +1,5 @@
 ## Google documents
+* [Firebase release notes](https://firebase.google.com/support/releases)
 * [Firebase Guides](https://firebase.google.com/docs/guides/?authuser=0)
 * [Firebase Reference](https://firebase.google.com/docs/reference/js/)
 * [Firebase Realtime database for Web Apps](https://firebase.google.com/docs/database/web/start)
