@@ -1,11 +1,14 @@
-## Documents
-* [Google - Firebase Guides](https://firebase.google.com/docs/guides/?authuser=0)
-* [Google - Firebase Reference](https://firebase.google.com/docs/reference/js/)
-* [Google - Firebase Realtime database for Web Apps](https://firebase.google.com/docs/database/web/start)
-* [Google - Authenticate with Firebase using Password-Based Accounts using Javascript](https://firebase.google.com/docs/auth/web/password-auth)
-* [Firebase for web platform (for Firebase version 2.4.2)](https://www.firebase.com/docs/web/)
+## Google documents
+* [Firebase Guides](https://firebase.google.com/docs/guides/?authuser=0)
+* [Firebase Reference](https://firebase.google.com/docs/reference/js/)
+* [Firebase Realtime database for Web Apps](https://firebase.google.com/docs/database/web/start)
+### Firebase Authentication
+* [Authenticate with Firebase using Password-Based Accounts using Javascript](https://firebase.google.com/docs/auth/web/password-auth)
+* [Manage Users in Firebase](https://firebase.google.com/docs/auth/web/manage-users)
+   * [createUserWithEmailAndPassword](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#createUserWithEmailAndPassword)
+   * [signInWithEmailAndPassword](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#signInWithEmailAndPassword)
 
-## Video
+## Videos
 * [The Firebase YouTube Channel](https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg)
 * [Getting Started with Firebase on the Web - Firecasts](https://www.youtube.com/watch?v=k1D0_wFlXgo)
 * [Getting started with Firebase Auth on the Web - Firecasts](https://www.youtube.com/watch?v=-OKrloDzGpU)
