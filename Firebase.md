@@ -4,6 +4,7 @@
 * [Firebase Reference](https://firebase.google.com/docs/reference/js/)
 * [Firebase Realtime database for Web Apps](https://firebase.google.com/docs/database/web/start)
 ### Firebase Authentication
+* [Users in Firebase Projects](https://firebase.google.com/docs/auth/users)
 * [Authenticate with Firebase using Password-Based Accounts using Javascript](https://firebase.google.com/docs/auth/web/password-auth)
 * [Manage Users in Firebase](https://firebase.google.com/docs/auth/web/manage-users)
    * [createUserWithEmailAndPassword](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#createUserWithEmailAndPassword)
