@@ -9,6 +9,11 @@
 * [Manage Users in Firebase](https://firebase.google.com/docs/auth/web/manage-users)
    * [createUserWithEmailAndPassword](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#createUserWithEmailAndPassword)
    * [signInWithEmailAndPassword](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#signInWithEmailAndPassword)
+### Enabling Offline Capabilities in JavaScript
+* [Managing Presence](https://firebase.google.com/docs/database/web/offline-capabilities#section-presence)
+* [Detecting Connection State](https://firebase.google.com/docs/database/web/offline-capabilities#section-connection-state)
+* [Handling Latency](https://firebase.google.com/docs/database/web/offline-capabilities#section-latency)
+* [Sample Presence App](https://firebase.google.com/docs/database/web/offline-capabilities#section-sample)
 
 ## Videos
 * [The Firebase YouTube Channel](https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg)
