@@ -36,3 +36,4 @@
 ## Solutions
 * [Firebase v3 updateProfile Method](https://stackoverflow.com/questions/38559457/firebase-v3-updateprofile-method)
 * [Check if user is online for a chat app made using Firebase](https://stackoverflow.com/questions/39845411/check-if-user-is-online-for-a-chat-app-made-using-firebase)
+* [firebase-online-user-count-example](https://gist.github.com/ajaxray/17d6ec5107d2f816cc8a284ce4d7242e) <- I don't understand right now about this code but I will return later.
