@@ -35,3 +35,4 @@
 
 ## Solutions
 * [Firebase v3 updateProfile Method](https://stackoverflow.com/questions/38559457/firebase-v3-updateprofile-method)
+* [Check if user is online for a chat app made using Firebase](https://stackoverflow.com/questions/39845411/check-if-user-is-online-for-a-chat-app-made-using-firebase)
