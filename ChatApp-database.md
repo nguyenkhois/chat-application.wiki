@@ -13,7 +13,7 @@
 | userId        | string        | No           |              | master key (get this key from Google-Users)|
 | displayName   | string        | No           | 50           | a-z, A-Z, 0-9, äöå, ÄÖÅ        |
 | phoneNumber   | number        | Yes          | 20           | 0-9                            |
-| photoURL      | string        | Yes          | 200          |                                |
+| photoUrl      | string        | Yes          | 200          |                                |
 | isOnline      | boolean       | true/false   |              | No                             |
 
 | Channels      |               |              |              |              |
