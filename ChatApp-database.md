@@ -29,5 +29,5 @@
 | messageId     | string        | No           | get by key() | master key   |
 | userId        | string        | No           |              | foreign key  |
 | channelId     | number        | No           |              | foreign key  |
-| content       | string        | No           | 200          | Yes          |
+| content       | string        | No           | 1->200       | Yes          |
 | timeStamp     | string        | No           | Auto         | No           | 
