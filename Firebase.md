@@ -7,7 +7,7 @@
 * [Users in Firebase Projects](https://firebase.google.com/docs/auth/users)
 * [Authenticate with Firebase using Password-Based Accounts using Javascript](https://firebase.google.com/docs/auth/web/password-auth)
 * [Manage Users in Firebase](https://firebase.google.com/docs/auth/web/manage-users)
-   * [Get the currently signed-in user](https://firebase.google.com/docs/auth/web/manage-users#get_the_currently_signed_in_user)
+   * [onAuthStateChanged](https://firebase.google.com/docs/auth/web/manage-users#get_the_currently_signed_in_user)
    * [createUserWithEmailAndPassword](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#createUserWithEmailAndPassword)
    * [signInWithEmailAndPassword](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#signInWithEmailAndPassword)
 ### Enabling Offline Capabilities in JavaScript
