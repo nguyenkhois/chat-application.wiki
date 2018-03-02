@@ -14,6 +14,10 @@
 * [Detecting Connection State](https://firebase.google.com/docs/database/web/offline-capabilities#section-connection-state)
 * [Handling Latency](https://firebase.google.com/docs/database/web/offline-capabilities#section-latency)
 * [Sample Presence App](https://firebase.google.com/docs/database/web/offline-capabilities#section-sample)
+### [Firebase API Reference](https://firebase.google.com/docs/reference/)
+* [firebase.auth.Auth](https://firebase.google.com/docs/reference/js/firebase.auth.Auth)
+* [firebase.User](https://firebase.google.com/docs/reference/js/firebase.User)
+* [firebase.UserInfo](https://firebase.google.com/docs/reference/js/firebase.UserInfo)
 
 ## Videos
 * [The Firebase YouTube Channel](https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg)
