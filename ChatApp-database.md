@@ -6,7 +6,7 @@
 | email         | string        | No           | 50           | Yes          |
 | password      | string        | No           | 50           | a-z, A-Z, 0-9|
 
-### Our databse
+### Our database
 | Users         |               |              |              |                                |
 | ------------- |:-------------:|:------------:|-------------:|:------------------------------:|
 | **Properties**| **Data Types**|**Allow null**|**Max length**|**Validation**                  |
