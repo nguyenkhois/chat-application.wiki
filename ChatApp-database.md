@@ -2,7 +2,7 @@
 | Google-Users  |               |              |              |              |
 | ------------- |:-------------:|:------------:|-------------:|:------------:|
 | **Properties**| **Data Types**|**Allow null**|**Max length**|**Validation**|
-| uid           | string        |              |              | master key   |
+| uid           | string        |              | Auto         | master key   |
 | email         | string        | No           | 50           | Yes          |
 | password      | string        | No           | 50           | a-z, A-Z, 0-9|
 
@@ -26,8 +26,8 @@
 | Messages      |               |              |              |              |
 | ------------- |:-------------:|:------------:|-------------:|:------------:|
 | **Properties**| **Data Types**|**Allow null**|**Max length**|**Validation**|
-| messageId     | string        | No           | get by FB key| master key   |
+| messageId     | string        | No           | get by key() | master key   |
 | userId        | string        | No           |              | foreign key  |
 | channelId     | number        | No           |              | foreign key  |
 | content       | string        | No           | 200          | Yes          |
-| timeStamp     | string        | No           | auto         | No           | 
+| timeStamp     | string        | No           | Auto         | No           | 
