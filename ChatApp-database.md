@@ -3,16 +3,16 @@
 | ------------- |:-------------:|:------------:|-------------:|:------------:|
 | **Properties**| **Data Types**|**Allow null**|**Max length**|**Validation**|
 | uid           | string        |              | Auto         | master key   |
-| email         | string        | No           | 50           | Yes          |
-| password      | string        | No           | 50           | a-z, A-Z, 0-9|
+| email         | string        | No           | 6->50        | Yes          |
+| password      | string        | No           | 6->50        | a-z, A-Z, 0-9|
 
 ### Our database
 | Users         |               |              |              |                                |
 | ------------- |:-------------:|:------------:|-------------:|:------------------------------:|
 | **Properties**| **Data Types**|**Allow null**|**Max length**|**Validation**                  |
 | userId        | string        | No           |              | master key (get this key from Google-Users)|
-| displayName   | string        | No           | 50           | a-z, A-Z, 0-9, äöå, ÄÖÅ        |
-| phoneNumber   | number        | Yes          | 20           | 0-9                            |
+| displayName   | string        | No           | 6->50        | a-z, A-Z, 0-9, äöå, ÄÖÅ        |
+| phoneNumber   | number        | Yes          | 6->20        | 0-9                            |
 | photoUrl      | string        | Yes          | 200          |                                |
 | isOnline      | boolean       | true/false   |              | No                             |
 
