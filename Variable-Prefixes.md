@@ -1,4 +1,9 @@
-### Overview
+## OVERVIEW
+* [JavaScript Style Guide and Coding Conventions](https://www.w3schools.com/js/js_conventions.asp)
+* [JavaScript Performance](https://www.w3schools.com/js/js_performance.asp)
+   > Accessing the HTML DOM is very slow, compared to other JavaScript statements.If you expect to access a DOM element several times, access it once, and use it as a local variable.
+* Prefixes
+
 | [FORMS](https://github.com/nguyenkhois/chat-application/wiki/_new#on-forms)             |              |
 |---------          |:------:      |
 | **HTML elements** | **Prefixes** |
@@ -13,8 +18,9 @@
 | HTML element  | ele_         |
 | String        | str_         |
 
-View below details of examples
+View below details of descriptions
 
+## DESCRIPTIONS
 ### On forms
 * `<input>, <textarea>`: txt_
 ```
