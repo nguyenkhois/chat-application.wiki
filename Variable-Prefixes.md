@@ -11,6 +11,7 @@
 | `<textarea>`      | txt_         |
 | `<button>`        | btn_         |
 | `<form>`          | frm_         |
+| `<table>`         | tb_          |
 
 | [CODE](https://github.com/nguyenkhois/chat-application/wiki/_new#in-js-code)          |              |
 |---------      |:------:      |
