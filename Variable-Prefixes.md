@@ -20,6 +20,8 @@
 | **Variables** | **Prefixes** |
 | HTML element  | ele_         |
 | String        | str_         |
+| Object        | obj_         |
+| Array         | arr_         |
 
 View below details of descriptions
 
