@@ -21,6 +21,7 @@
 | **Properties**| **Data Types**|**Allow null**|**Max length**|**Validation**|
 | channelId     | number        | No           | 10           | master key   |
 | channelName   | string        | No           | 50           | a-z, A-Z, 0-9|
+| defaultChannel| boolean       | true/false   |              | No           |
 
 
 | Messages      |               |              |              |              |
