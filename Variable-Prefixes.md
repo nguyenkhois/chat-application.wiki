@@ -13,6 +13,7 @@
 | `<form>`          | frm_         |
 | `<table>`         | tb_          |
 | `<a>`             | lnk_         |
+| display area      | dsp_         |
 
 | [CODE](https://github.com/nguyenkhois/chat-application/wiki/_new#in-js-code)          |              |
 |---------      |:------:      |
