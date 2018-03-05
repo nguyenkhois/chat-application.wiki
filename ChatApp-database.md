@@ -11,7 +11,7 @@
 | ------------- |:-------------:|:------------:|-------------:|:------------------------------:|
 | **Properties**| **Data Types**|**Allow null**|**Max length**|**Validation**                  |
 | userId        | string        | No           |              | master key (get this key from Google-Users)|
-| displayName   | string        | No           | 6->50        | a-z, A-Z, 0-9, äöå, ÄÖÅ        |
+| displayName   | string        | No           | 3->50        | a-z, A-Z, 0-9, äöå, ÄÖÅ        |
 | phoneNumber   | number        | Yes          | 6->20        | 0-9                            |
 | photoUrl      | string        | Yes          | 10->200      |                                |
 | isOnline      | boolean       | true/false   |              | No                             |
