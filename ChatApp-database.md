@@ -32,3 +32,4 @@
 | channelId     | number        | No           |              | foreign key  |
 | content       | string        | No           | 1->200       | Yes          |
 | timeStamp     | string        | No           | Auto         | No           | 
+| displayName   | string        | No           | 3->50        | a-z, A-Z, 0-9, äöå, ÄÖÅ|
