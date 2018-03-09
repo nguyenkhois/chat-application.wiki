@@ -1,6 +1,6 @@
 # Common objects
 | Object                              | Created by        | Used by      | Removed by   | Notes        |
-| ----------------------------------- |:-----------------:|:------------:|-------------:|:------------:|
+| ----------------------------------- |:-----------------:|:------------:|:------------:|:------------:|
 | localStorage.chatappCurrentUserInfo | Sign in - Sign up | Chat app     | Sign out     | HTML5 web storage |
 | localStorage.chatappChannelId       | Chat app          | Chat app     | Sign out     | HTML5 web storage |
 
