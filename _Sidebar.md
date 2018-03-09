@@ -2,3 +2,4 @@
 * [ChatApp database](https://github.com/nguyenkhois/chat-application/wiki/ChatApp-database)
 * [ChatApp common objects](https://github.com/nguyenkhois/chat-application/wiki/Common-objects)
 * [Variable Prefixes](https://github.com/nguyenkhois/chat-application/wiki/Variable-Prefixes)
+* [Firebase](https://github.com/nguyenkhois/chat-application/wiki/Firebase)
